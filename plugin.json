@@ -1,0 +1,17 @@
+{
+  "name": "fin-captable-dilution-esop",
+  "displayName": "Quản trị Bảng sở hữu vốn (Cap Table), pha loãng cổ phần và quỹ ESOP",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fin-captable-dilution-esop",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quản trị Bảng sở hữu vốn (Cap Table), pha loãng cổ phần và quỹ ESOP - Xây dựng và mô phỏng Bảng cơ cấu sở hữu cổ phần (Cap Table) qua các vòng gọi vốn | AI Skill Tài chính DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fin-captable-dilution-esop cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fin-captable-dilution-esop"
+  ]
+}
